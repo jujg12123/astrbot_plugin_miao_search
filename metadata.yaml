@@ -5,4 +5,5 @@ short_desc: 让 LLM 拥有联网搜索与网页正文精读能力。
 version: v1.0.0
 author: jujg12123
 repo: https://github.com/jujg12123/astrbot_plugin_miao_search
+category: utility
 astrbot_version: ">=4.5.7"
